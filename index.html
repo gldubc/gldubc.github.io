@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,26 +8,26 @@
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
     <link rel="manifest" href="assets/site.webmanifest">
-    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./styles.css?v=0ed1d0d6f3">
 </head>
 <body>
 
 <nav class="tabs">
-    <a href="#thesis" class="tab" id="tab-thesis">Thesis</a>
-    <a href="#elixirconf" class="tab" id="tab-elixirconf">ElixirConf 2026</a>
     <a href="#about" class="tab" id="tab-about">About</a>
+    <a href="#typing-elixir" class="tab" id="tab-typing-elixir">Typing Elixir</a>
+    <a href="#thesis" class="tab" id="tab-thesis">Thesis</a>
 </nav>
 
-<!-- About / CV Section (comes first in DOM for CSS sibling trick) -->
+<!-- About / CV Section (default page) -->
 <section id="about" class="page">
     <div class="about-container">
         <header class="profile-header">
-            <img src="assets/avatar.jpg" alt="Guillaume Duboc" class="avatar">
+            <img src="assets/pic-me.jpg" alt="Guillaume Duboc" class="avatar" width="160" height="160">
             <div class="profile-info">
                 <h1>Guillaume Duboc</h1>
-                <h2>PhD Student at <a href="https://dashbit.co/">Dashbit</a> + <a href="https://www.irif.fr/">IRIF</a></h2>
-                <p class="location">Paris, France</p>
-                <p class="bio">I am working on set-theoretic type systems for dynamic languages such as Elixir.</p>
+                <h2>Postdoctoral Research Assistant at the <a href="https://www.bristol.ac.uk/">University of Bristol</a></h2>
+                <p class="location">Bristol, United Kingdom</p>
+                <p class="bio">I work on set-theoretic type systems for dynamic languages, and collaborate with <a href="https://dashbit.co/">Dashbit</a> on the implementation of Elixir's type system.</p>
                 <nav class="social-links">
                     <a href="mailto:guillaume.duboc.fr@gmail.com" target="_blank">email</a>
                     <a href="https://github.com/gldubc" target="_blank">github</a>
@@ -48,23 +48,23 @@
                         <span class="entry-venue">arXiv pre-print</span>
                     </div>
                 </article>
-                <article class="entry has-award">
-                    <span class="entry-year">2023</span>
-                    <div class="entry-content">
-                        <a href="https://www.irif.fr/_media/users/gduboc/elixir-types.pdf" target="_blank" class="entry-title">
-                            The Design Principles of the Elixir Type System</a>
-                        <p class="entry-authors">Giuseppe Castagna, Guillaume Duboc, José Valim</p>
-                        <span class="entry-venue">The Art, Science, and Engineering of Programming</span>
-                        <span class="award">Best Paper of the Year</span>
-                    </div>
-                </article>
                 <article class="entry">
-                    <span class="entry-year">2023</span>
+                    <span class="entry-year">2024</span>
                     <div class="entry-content">
                         <a href="https://hal.science/hal-04406407/document" target="_blank" class="entry-title">
                             Un prototype de système de types graduels ensemblistes pour Elixir</a>
                         <p class="entry-authors">Guillaume Duboc</p>
                         <span class="entry-venue">JFLA</span>
+                    </div>
+                </article>
+                <article class="entry has-award">
+                    <span class="entry-year">2023</span>
+                    <div class="entry-content">
+                        <a href="https://programming-journal.org/2024/8/4/" target="_blank" class="entry-title">
+                            The Design Principles of the Elixir Type System</a>
+                        <p class="entry-authors">Giuseppe Castagna, Guillaume Duboc, José Valim</p>
+                        <span class="entry-venue">The Art, Science, and Engineering of Programming</span>
+                        <span class="award">Best Paper of the Year</span>
                     </div>
                 </article>
                 <article class="entry has-award">
@@ -88,7 +88,7 @@
                     <div class="entry-content">
                         <a href="#elixirconf" class="entry-title">
                             From Guards to Types</a>
-                        <span class="entry-venue">ElixirConf 2026 · slides, resources and test viewer</span>
+                        <span class="entry-venue">ElixirConf EU 2026 · slides and examples</span>
                     </div>
                 </article>
                 <article class="entry">
@@ -96,7 +96,7 @@
                     <div class="entry-content">
                         <a href="https://www.youtube.com/watch?v=eBzoZWgZ334" target="_blank" class="entry-title">
                             The Design Principles of the Elixir Type System</a>
-                        <span class="entry-venue">Code BEAM 2023</span>
+                        <span class="entry-venue">Code BEAM Europe 2023</span>
                     </div>
                 </article>
                 <article class="entry">
@@ -104,7 +104,7 @@
                     <div class="entry-content">
                         <a href="https://www.youtube.com/watch?v=gJJH7a2J9O8&t=0s" target="_blank" class="entry-title">
                             Bringing Types to Elixir</a>
-                        <span class="entry-venue">ElixirConf 2023</span>
+                        <span class="entry-venue">ElixirConf EU 2023</span>
                     </div>
                 </article>
             </div>
@@ -127,6 +127,144 @@
                 </a>
             </div>
         </section>
+    </div>
+</section>
+
+<section id="typing-elixir" class="page">
+    <div class="resources-container">
+        <header class="resources-header">
+            <h1>Typing Elixir</h1>
+            <a href="https://elixir.hexdocs.pm/gradual-set-theoretic-types.html" target="_blank" rel="noopener">Type system documentation</a>
+        </header>
+
+        <ol class="resource-list" aria-label="Resources, newest first">
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://elixir-lang.org/blog/2026/06/03/elixir-v1-20-0-released/" target="_blank" rel="noopener" class="resource-title">Elixir v1.20 released: now a gradually typed language</a>
+                    <p class="resource-meta"><span class="resource-category">Blog post</span> · <span class="resource-authors">José Valim</span> · <span class="resource-source">Elixir blog</span> · <time class="resource-date" datetime="2026-06">Jun 2026</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="#elixirconf" class="resource-title">From Guards to Types</a>
+                    <p class="resource-meta"><span class="resource-category">Talk</span> · <span class="resource-authors">Guillaume Duboc</span> · <span class="resource-source">ElixirConf EU</span> · <a href="elixirconf-2026/downloads/ElixirConf26-types.pdf" target="_blank" rel="noopener">Slides</a> · <time class="resource-date" datetime="2026-04">Apr 2026</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://www.youtube.com/watch?v=Ay-gnCqDw9o" target="_blank" rel="noopener" class="resource-title">Precision in Type System Design</a>
+                    <p class="resource-meta"><span class="resource-category">Talk</span> · <span class="resource-authors">José Valim</span> · <span class="resource-source">ElixirConf EU</span> · <time class="resource-date" datetime="2026-04">Apr 2026</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://dashbit.co/blog/type-systems-are-leaky-abstractions-map-take" target="_blank" rel="noopener" class="resource-title">Type systems are leaky abstractions: the case of Map.take!/2</a>
+                    <p class="resource-meta"><span class="resource-category">Blog post</span> · <span class="resource-authors">José Valim</span> · <span class="resource-source">Dashbit</span> · <time class="resource-date" datetime="2026-03">Mar 2026</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="assets/duboc-phd-thesis-typing-elixir.pdf" target="_blank" rel="noopener" class="resource-title">Typing Dynamic Languages with Set-Theoretic Types: The Case of Elixir</a>
+                    <p class="resource-meta"><span class="resource-category">Paper</span> · <span class="resource-authors">Guillaume Duboc</span> · <span class="resource-source">PhD thesis · Université Paris Cité</span> · <time class="resource-date" datetime="2026-01">Jan 2026</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://elixir-lang.org/blog/2026/01/09/type-inference-of-all-and-next-15/" target="_blank" rel="noopener" class="resource-title">Type inference of all constructs and the next 15 months</a>
+                    <p class="resource-meta"><span class="resource-category">Blog post</span> · <span class="resource-authors">José Valim</span> · <span class="resource-source">Elixir blog</span> · <time class="resource-date" datetime="2026-01">Jan 2026</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://elixir-lang.org/blog/2025/12/02/lazier-bdds-for-set-theoretic-types/" target="_blank" rel="noopener" class="resource-title">Lazier Binary Decision Diagrams (BDDs) for set-theoretic types</a>
+                    <p class="resource-meta"><span class="resource-category">Blog post</span> · <span class="resource-authors">José Valim, Guillaume Duboc</span> · <span class="resource-source">Elixir blog</span> · <time class="resource-date" datetime="2025-12">Dec 2025</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://elixir-lang.org/blog/2025/10/16/elixir-v1-19-0-released/" target="_blank" rel="noopener" class="resource-title">Elixir v1.19 released: enhanced type checking and up to 4x faster compilation for large projects</a>
+                    <p class="resource-meta"><span class="resource-category">Blog post</span> · <span class="resource-authors">José Valim</span> · <span class="resource-source">Elixir blog</span> · <time class="resource-date" datetime="2025-10">Oct 2025</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://www.youtube.com/watch?v=6PnGDXhcK1o" target="_blank" rel="noopener" class="resource-title">What’s New in Elixir Types</a>
+                    <p class="resource-meta"><span class="resource-category">Talk</span> · <span class="resource-authors">Guillaume Duboc</span> · <span class="resource-source">ElixirConf EU</span> · <time class="resource-date" datetime="2025-05">May 2025</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://dashbit.co/blog/data-evolution-with-set-theoretic-types" target="_blank" rel="noopener" class="resource-title">Data evolution with set-theoretic types</a>
+                    <p class="resource-meta"><span class="resource-category">Blog post</span> · <span class="resource-authors">José Valim</span> · <span class="resource-source">Dashbit</span> · <time class="resource-date" datetime="2025-01">Jan 2025</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://elixir-lang.org/blog/2024/08/28/typing-lists-and-tuples/" target="_blank" rel="noopener" class="resource-title">Typing lists and tuples in Elixir</a>
+                    <p class="resource-meta"><span class="resource-category">Blog post</span> · <span class="resource-authors">José Valim</span> · <span class="resource-source">Elixir blog</span> · <time class="resource-date" datetime="2024-08">Aug 2024</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://www.youtube.com/watch?v=Bf7dp0Yj8Po" target="_blank" rel="noopener" class="resource-title">Set-theoretic Types: The Theory, The Practice</a>
+                    <p class="resource-meta"><span class="resource-category">Talk</span> · <span class="resource-authors">Guillaume Duboc</span> · <span class="resource-source">ElixirConf US</span> · <time class="resource-date" datetime="2024-08">Aug 2024</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://arxiv.org/abs/2408.14345" target="_blank" rel="noopener" class="resource-title">Guard Analysis and Safe Erasure Gradual Typing: a Type System for Elixir</a>
+                    <p class="resource-meta"><span class="resource-category">Paper</span> · <span class="resource-authors">Giuseppe Castagna, Guillaume Duboc</span> · <span class="resource-source">arXiv preprint</span> · <a href="https://arxiv.org/pdf/2408.14345" target="_blank" rel="noopener">PDF</a> · <time class="resource-date" datetime="2024-08">Aug 2024</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://www.youtube.com/watch?v=B4NJz71Ah-k" target="_blank" rel="noopener" class="resource-title">Gradualize your language with set-theoretic types</a>
+                    <p class="resource-meta"><span class="resource-category">Talk</span> · <span class="resource-authors">Guillaume Duboc</span> · <span class="resource-source">Lambda Days</span> · <time class="resource-date" datetime="2024-05">May 2024</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://hal.science/hal-04406407/document" target="_blank" rel="noopener" class="resource-title">Un prototype de système de types graduels ensemblistes pour Elixir</a>
+                    <p class="resource-meta"><span class="resource-category">Paper</span> · <span class="resource-authors">Guillaume Duboc</span> · <span class="resource-source">JFLA</span> · <time class="resource-date" datetime="2024-02">Feb 2024</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://www.youtube.com/watch?v=eBzoZWgZ334" target="_blank" rel="noopener" class="resource-title">The Design Principles of the Elixir Type System</a>
+                    <p class="resource-meta"><span class="resource-category">Talk</span> · <span class="resource-authors">Guillaume Duboc, Giuseppe Castagna</span> · <span class="resource-source">Code BEAM Europe</span> · <time class="resource-date" datetime="2023-10">Oct 2023</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://programming-journal.org/2024/8/4/" target="_blank" rel="noopener" class="resource-title">The Design Principles of the Elixir Type System</a>
+                    <p class="resource-meta"><span class="resource-category">Paper</span> · <span class="resource-authors">Giuseppe Castagna, Guillaume Duboc, José Valim</span> · <span class="resource-source">The Art, Science, and Engineering of Programming</span> · <a href="https://www.irif.fr/_media/users/gduboc/elixir-types.pdf" target="_blank" rel="noopener">PDF</a> · <time class="resource-date" datetime="2023-10">Oct 2023</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://elixir-lang.org/blog/2023/09/20/strong-arrows-gradual-typing/" target="_blank" rel="noopener" class="resource-title">Strong arrows: a new approach to gradual typing</a>
+                    <p class="resource-meta"><span class="resource-category">Blog post</span> · <span class="resource-authors">José Valim</span> · <span class="resource-source">Elixir blog</span> · <time class="resource-date" datetime="2023-09">Sep 2023</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://elixir-lang.org/blog/2023/06/22/type-system-updates-research-dev/" target="_blank" rel="noopener" class="resource-title">Type system updates: moving from research into development</a>
+                    <p class="resource-meta"><span class="resource-category">Blog post</span> · <span class="resource-authors">José Valim</span> · <span class="resource-source">Elixir blog</span> · <time class="resource-date" datetime="2023-06">Jun 2023</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://www.youtube.com/watch?v=gJJH7a2J9O8" target="_blank" rel="noopener" class="resource-title">Bringing Types to Elixir</a>
+                    <p class="resource-meta"><span class="resource-category">Talk</span> · <span class="resource-authors">Giuseppe Castagna, Guillaume Duboc</span> · <span class="resource-source">ElixirConf EU</span> · <time class="resource-date" datetime="2023-04">Apr 2023</time></p>
+                </div>
+            </li>
+            <li class="resource-entry">
+                <div class="resource-content">
+                    <a href="https://elixir-lang.org/blog/2022/10/05/my-future-with-elixir-set-theoretic-types/" target="_blank" rel="noopener" class="resource-title">My Future with Elixir: set-theoretic types</a>
+                    <p class="resource-meta"><span class="resource-category">Blog post</span> · <span class="resource-authors">José Valim</span> · <span class="resource-source">Elixir blog</span> · <time class="resource-date" datetime="2022-10">Oct 2022</time></p>
+                </div>
+            </li>
+        </ol>
     </div>
 </section>
 
